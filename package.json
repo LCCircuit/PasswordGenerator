@@ -1,0 +1,14 @@
+{
+  "name": "PasswordGenerator",
+  "version": "1.0.0",
+  "description": "sjsjsjsjsjsjsjsjsjsj",
+  "main": "Password.js",
+  "scripts": {
+    "start": "node Password.js"
+  },
+  "author": "Qarvos",
+  "license": "ISC",
+  "dependencies": {
+    "telegraf": "^4.15.3"
+  }
+}
