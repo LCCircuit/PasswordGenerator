@@ -1,6 +1,6 @@
 const {Telegraf} = require('telegraf')
 
-const bot = new Telegraf('6365867565:AAGaYDa7V8mLMJBTc-RYjL4uEqP8PkhxNNs')
+const bot = new Telegraf('API_TOKEN')
 
 const password = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789'
 
